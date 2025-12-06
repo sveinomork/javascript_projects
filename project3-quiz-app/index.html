@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 3: Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div id="quizContainer" class="quiz-container">
+            <div class="quiz-header">
+                <h1>JavaScript Quiz</h1>
+                <div class="progress">
+                    <span id="questionNumber">Question 1 of 5</span>
+                    <span id="score">Score: 0</span>
+                </div>
+            </div>
+
+            <div id="questionContainer">
+                <div class="timer-container">
+                    <svg class="timer-circle" width="60" height="60">
+                        <circle class="timer-background" cx="30" cy="30" r="25"></circle>
+                        <circle class="timer-progress" cx="30" cy="30" r="25"></circle>
+                    </svg>
+                    <span class="timer-text" id="timerText">5</span>
+                </div>
+                <h2 id="question">Question will appear here</h2>
+                <div id="answersContainer" class="answers-container">
+                    <!-- Answer buttons will be generated here -->
+                </div>
+            </div>
+
+            <div id="feedback" class="feedback hidden">
+                <p id="feedbackText"></p>
+                <button id="nextBtn">Next Question</button>
+            </div>
+        </div>
+
+        <div id="resultsContainer" class="results-container hidden">
+            <h2>Quiz Complete!</h2>
+            <p id="finalScore"></p>
+            <p id="message"></p>
+            <button id="retryBtn">Try Again</button>
+        </div>
+    </div>
+
+    <script src="script_refactor.js"></script>
+</body>
+</html>

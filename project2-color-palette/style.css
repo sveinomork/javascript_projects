@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #1a1a2e;
+    color: white;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.5rem;
+}
+
+#generateBtn {
+    display: block;
+    margin: 0 auto 40px;
+    padding: 15px 40px;
+    background: #0f3460;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+#generateBtn:hover {
+    background: #16213e;
+    transform: translateY(-2px);
+}
+
+#paletteContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    margin-bottom: 50px;
+}
+
+.color-box {
+    height: 200px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.3s;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 15px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    position: relative; /* ADD THIS LINE */
+}
+
+.color-box:hover {
+    transform: scale(1.05);
+}
+
+.color-code {
+    background: rgba(0, 0, 0, 0.5);
+    padding: 8px;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.favorites-section {
+    margin-top: 40px;
+    padding-top: 40px;
+    border-top: 2px solid #0f3460;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+#favoritesContainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 20px;
+    min-height: 50px;
+}
+
+.favorite-item {
+    width: 80px;
+    height: 80px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.3s;
+    position: relative;
+}
+
+.favorite-item:hover {
+    transform: scale(1.1);
+}
+
+#clearFavoritesBtn {
+    padding: 10px 20px;
+    background: #e94560;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#clearFavoritesBtn:hover {
+    background: #c23654;
+}
+
+.notification {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: #0f3460;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    transition: opacity 0.3s;
+}
+
+.notification.hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* Only show icons inside color boxes */
+.color-box .copy-btn,
+.color-box .star-btn {
+    position: absolute;
+    cursor: pointer;
+    font-size: 20px;
+    transition: transform 0.2s;
+}
+
+.color-box .copy-btn {
+    top: 10px;
+    left: 10px;
+}
+
+.color-box .star-btn {
+    top: 10px;
+    right: 10px;
+}
+
+.color-box .copy-btn:hover,
+.color-box .star-btn:hover {
+    transform: scale(1.2);
+}
